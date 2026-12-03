@@ -171,6 +171,7 @@ const universalRequiredIndicator = asStr(formsCfg?.requiredIndicator) || '*'
 const lpKeyword = (lp?.keyword && String(lp.keyword).trim()) || ''
 const lpSlug = (lp?.slug && String(lp.slug).trim()) || ''
 const isLp = !!(lp && lpKeyword && lpSlug)
+const headerNavItems = isLp ? [] : navItems
 const lpBreadcrumbItems = isLp
   ? simpleBreadcrumbItems(titleCaseSlugPart(lpSlug) || asStr(lpKeyword))
   : []
@@ -737,7 +738,7 @@ const serviceHref = (svc) => {
         </a>
         <HeaderNavActions telHref={telLink} phoneDisplay={phoneDisplay} />
         <nav class="nav">
-          {navItems?.map((item, i) => {
+          {headerNavItems?.map((item, i) => {
             const label = asStr(item.label)
             const href = asStr(item.href)
             const dropdown = item.dropdown
@@ -772,7 +773,7 @@ const serviceHref = (svc) => {
   <div id="header-nav-spacer" class="header-nav-spacer" aria-hidden="true"></div>
 
   <main>
-    {isLp ? <Breadcrumbs items={lpBreadcrumbItems} /> : null}
+    {/* Paid LPs: no breadcrumbs */}
     <section
       class:list={[
         'hero',
