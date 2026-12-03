@@ -4,8 +4,20 @@
   "installCommand": "cd astro-site && npm ci",
   "buildCommand": "cd astro-site && npm run build",
   "outputDirectory": "astro-site/dist",
-  "trailingSlash": true,
+  "routes": [
+    { "src": "^/\\.well-known(?:/.*)?$" }
+  ],
   "redirects": [
+    {
+      "source": "/:path((?!lp/free-gutter-inspection(?:/|$))(?!\\.well-known(?:/|$))(?:[^/]+/)*[^/\\.]+)",
+      "destination": "/:path/",
+      "permanent": true
+    },
+    {
+      "source": "/:path((?!\\.well-known(?:/|$))(?:[^/]+/)*[^/]+\\.\\w+)/",
+      "destination": "/:path",
+      "permanent": true
+    },
     {
       "source": "/sitemap.xml",
       "destination": "/sitemap-index.xml",
@@ -487,12 +499,16 @@
       "permanent": true
     },
     {
-      "source": "/:path((?!api/)(?!.*\\.).*[^/])",
+      "source": "/:path((?!api/)(?!lp/free-gutter-inspection(?:/|$))(?!.*\\.).*[^/])",
       "destination": "/:path/",
       "permanent": true
     }
   ],
   "rewrites": [
+    { "source": "/lp/free-gutter-inspection", "destination": "https://bluebird-sunlife-gutters.vercel.app/lp/free-gutter-inspection/" },
+    { "source": "/lp/free-gutter-inspection/", "destination": "https://bluebird-sunlife-gutters.vercel.app/lp/free-gutter-inspection/" },
+    { "source": "/lp/free-gutter-inspection/:path*", "destination": "https://bluebird-sunlife-gutters.vercel.app/lp/free-gutter-inspection/:path*" },
+    { "source": "/lp/free-gutter-inspection/:path*/", "destination": "https://bluebird-sunlife-gutters.vercel.app/lp/free-gutter-inspection/:path*/" },
     { "source": "/seamless-gutters/", "destination": "/services/seamless-gutters-tampa-fl/" },
     { "source": "/soffit-and-fascias/", "destination": "/services/soffit-fascia-repair-tampa-fl/" },
     { "source": "/super-gutters/", "destination": "/services/super-gutters-tampa-fl/" },
@@ -536,6 +552,20 @@
     { "source": "/service-area/gutters-wesley-chapel-fl/", "destination": "/locations/wesley-chapel-florida/" },
     { "source": "/service-area/gutters-wimauma-fl/", "destination": "/locations/gutters-wimauma-fl/" },
     { "source": "/service-area/gutters-zephyrhills-fl/", "destination": "/locations/zephyrhills-florida/" }
+  ],
+  "headers": [
+    {
+      "source": "/lp/free-gutter-inspection/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    },
+    {
+      "source": "/lp/free-gutter-inspection",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    }
   ],
   "functions": {
     "api/lead.js": {
