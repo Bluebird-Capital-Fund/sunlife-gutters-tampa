@@ -59,8 +59,10 @@ const callLabelNav = applyTemplate(asStr(header.callCtaTemplate), { phoneDisplay
 const logoAriaLabel = applyTemplate(asStr(header.logoAriaLabelTemplate), { companyName }) || companyName
 const navItems = Array.isArray(header.navItems) ? header.navItems : []
 
-const pageTitle = asStr(reviewsPage?.headline) || 'Reviews | SGT'
-const pageDescription = asStr(reviewsPage?.lead) || 'Customer reviews from SGT.'
+const pageTitle = 'SunLife Gutters Customer Reviews | Tampa, FL'
+const pageDescription =
+  'Considering new gutters for your Tampa home? Explore SunLife Gutters reviews and hear directly from homeowners who have completed similar projects.'
+const pageH1 = 'SunLife Gutters Reviews in Tampa'
 
 const reviewsData = settings?.reviews ?? homePage?.reviews ?? {}
 const reviewSummary = reviewsData?.summary ?? {}
@@ -164,7 +166,7 @@ const breadcrumbItems = simpleBreadcrumbItems('Reviews')
     <Breadcrumbs items={breadcrumbItems} />
     <section class="section google-reviews">
       <div class="container">
-        <h1 class="section-title reviews-title">What Tampa Bay Neighbors Say</h1>
+        <h1 class="section-title reviews-title">{pageH1}</h1>
         <div class="reviews-summary">
           <div class="reviews-summary-left">
             <p class="reviews-summary-brand">
