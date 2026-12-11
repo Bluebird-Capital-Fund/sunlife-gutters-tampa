@@ -3365,13 +3365,16 @@ form[data-lead-form] button[type="submit"].is-busy {
 }
 
 .hero-form h2,
-.hero-cta-panel h2 {
+.hero-form .hero-form-title,
+.hero-cta-panel h2,
+.hero-cta-panel .hero-form-title {
   margin: 0;
   color: var(--color-dark);
   text-align: center;
   font-family: var(--font-body);
   font-size: clamp(1.35rem, 2.2vw, 1.65rem);
   line-height: 1.15;
+  font-weight: 700;
 }
 
 .hero-form-sub,
@@ -3450,7 +3453,9 @@ form[data-lead-form] button[type="submit"].is-busy {
 }
 
 .hero-form--home h2,
-.hero-form--fold h2 {
+.hero-form--home .hero-form-title,
+.hero-form--fold h2,
+.hero-form--fold .hero-form-title {
   font-size: clamp(1.15rem, 1.8vw, 1.35rem);
 }
 

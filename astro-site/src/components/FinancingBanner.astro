@@ -34,7 +34,7 @@ const ariaLabel = isGreenskyEsLocale(locale) ? 'Financiamiento disponible' : 'Fi
         offers.map((offer, index) => (
           <article class="financing-banner-offer" data-plan={offer.id}>
             {index > 0 ? <div class="financing-banner-divider" aria-hidden="true" /> : null}
-            <h3 class="financing-banner-headline">
+            <p class="financing-banner-headline">
               {offer.bannerHeadline}
               {offer.bannerHeadlineRest ? (
                 <>
@@ -45,7 +45,7 @@ const ariaLabel = isGreenskyEsLocale(locale) ? 'Financiamiento disponible' : 'Fi
               ) : (
                 <sup>{offer.footnote}</sup>
               )}
-            </h3>
+            </p>
             {offer.bannerSupporting ? <p class="financing-banner-line">{offer.bannerSupporting}</p> : null}
             {offer.bannerNearby ? <p class="financing-banner-nearby">{offer.bannerNearby}</p> : null}
             {offer.bannerSmall ? <p class="financing-banner-small">{offer.bannerSmall}</p> : null}

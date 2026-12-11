@@ -44,7 +44,7 @@ const additional = getAdditionalPlans()
             <article class="financing-page-card" data-plan={offer.id}>
               <p class="financing-page-card-kicker">{offer.pageEyebrow}</p>
               <p class="financing-page-card-category">{offer.pageCategory}</p>
-              <h2 class="financing-page-card-headline">
+              <p class="financing-page-card-headline">
                 {offer.pageHeadline}
                 {offer.pageHeadlineRest ? (
                   <>
@@ -55,7 +55,7 @@ const additional = getAdditionalPlans()
                 ) : (
                   <sup>{offer.footnote}</sup>
                 )}
-              </h2>
+              </p>
               {offer.pageBody.map((line) => (
                 <p class="financing-page-card-body">{line}</p>
               ))}
@@ -73,7 +73,7 @@ const additional = getAdditionalPlans()
         {
           additional.map((offer) => (
             <article class="financing-page-additional-card" data-plan={offer.id}>
-              <h2 class="financing-page-additional-heading">{offer.pageCategory}</h2>
+              <p class="financing-page-additional-heading">{offer.pageCategory}</p>
               <p class="financing-page-additional-headline">
                 {offer.pageHeadline}
                 <sup>{offer.footnote}</sup>
