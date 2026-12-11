@@ -258,7 +258,7 @@ const lpHeroHeadlinesBySlug = {
 const heroHeadlineDisplay = isLp
   ? lpHeroHeadlinesBySlug[lpSlug] || `Summer Special! Save Money Today On ${lpKeyword}.`
   : asStr(hero?.headline)
-const heroEyebrow = 'Book Your Free Consultation'
+const heroEyebrow = isLp ? 'Book Your Free Consultation' : 'Top Choice for Seamless Gutters in Tampa'
 
 const lpFormAriaLabel = isLp ? 'Book Your Free Consultation' : 'Tell us about your Tampa Bay project'
 
