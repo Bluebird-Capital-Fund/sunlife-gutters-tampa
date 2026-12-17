@@ -1041,6 +1041,25 @@ a.btn-primary[href^="tel:"]:hover {
   .hero.hero-split:not(.is-lp) .hero-actions {
     margin-top: 0;
   }
+
+  /* City pages: smaller hero type so the call button stays above the fold */
+  .hero.is-city.hero-split:not(.is-lp) h1 {
+    font-size: 1.4rem;
+    line-height: 1.15;
+    margin-bottom: 0.4rem;
+  }
+
+  .hero.is-city.hero-split:not(.is-lp) .hero-eyebrow {
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.2rem;
+  }
+
+  .hero.is-city.hero-split:not(.is-lp) .hero-lead {
+    font-size: 0.95rem;
+    line-height: 1.35;
+    margin-bottom: 0.85rem;
+  }
 }
 
 .hero-eyebrow {
