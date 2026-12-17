@@ -1043,22 +1043,31 @@ a.btn-primary[href^="tel:"]:hover {
   }
 
   /* City pages: smaller hero type so the call button stays above the fold */
+  .hero.is-city.hero-split:not(.is-lp) {
+    padding-top: 0.4rem;
+  }
+
   .hero.is-city.hero-split:not(.is-lp) h1 {
-    font-size: 1.4rem;
-    line-height: 1.15;
-    margin-bottom: 0.4rem;
+    font-size: 1.2rem;
+    line-height: 1.12;
+    margin-bottom: 0.3rem;
   }
 
   .hero.is-city.hero-split:not(.is-lp) .hero-eyebrow {
-    font-size: 0.65rem;
-    letter-spacing: 0.08em;
-    margin-bottom: 0.2rem;
+    font-size: 0.62rem;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.15rem;
   }
 
   .hero.is-city.hero-split:not(.is-lp) .hero-lead {
+    font-size: 0.8125rem;
+    line-height: 1.28;
+    margin-bottom: 0.55rem;
+  }
+
+  .hero.is-city.hero-split:not(.is-lp) .hero-actions .btn-lg {
+    padding: 0.55rem 1rem;
     font-size: 0.95rem;
-    line-height: 1.35;
-    margin-bottom: 0.85rem;
   }
 }
 
