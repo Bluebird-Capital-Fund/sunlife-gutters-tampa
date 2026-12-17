@@ -955,7 +955,7 @@ a.btn-primary[href^="tel:"]:hover {
 /* Landing pages — mobile hero density */
 @media (max-width: 768px) {
   .hero.is-lp.hero-split {
-    padding-top: var(--space-xl);
+    padding-top: var(--space-3xl);
     padding-left: var(--space-lg);
     padding-right: var(--space-lg);
   }
@@ -3330,6 +3330,10 @@ form[data-lead-form] button[type="submit"].is-busy {
   min-height: auto;
   padding-top: var(--space-4xl);
   padding-bottom: 0;
+}
+
+.hero.is-lp.hero-split {
+  padding-top: calc(var(--space-4xl) + var(--space-2xl));
 }
 
 .hero-split-inner {
