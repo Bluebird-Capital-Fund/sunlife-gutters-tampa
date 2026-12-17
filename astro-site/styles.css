@@ -5023,9 +5023,17 @@ form[data-lead-form] button[type="submit"].is-busy {
     grid-template-columns: 1fr;
   }
 
+  .hero.is-home .hero-split-inner,
+  .hero.hero-split .hero-split-inner {
+    grid-template-columns: 1fr;
+  }
+
   .hero-form,
   .hero-cta-panel {
     transform: none;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
   }
 
   .google-reviews .testimonials-grid {
